@@ -1,3 +1,3 @@
-# ES3H3_ExamPrep
+# Exam Prep
 
-Preparing for exam. Contains scripts from Labs, Independent Studying, Mock Test, and Self-Mock Replicas. University of Warwick Machine Learning for Intelligent Systems Module, School of Engineering
+Preparing for exam. Contains scripts from Labs, Independent Studying, Mock Test, and Self-Mock Replicas. ML, School of Engineering
